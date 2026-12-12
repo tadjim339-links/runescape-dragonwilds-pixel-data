@@ -1,0 +1,22 @@
+{
+  "name": "runescape-dragonwilds-pixel-data",
+  "version": "1.0.0",
+  "description": "Sprite and asset reference data for RuneScape: Dragonwilds - item IDs, frame counts, and dimensions",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "runescape",
+    "dragonwilds",
+    "game-data",
+    "sprites"
+  ],
+  "author": "Dragonwilds Guide",
+  "license": "MIT",
+  "homepage": "https://dragonwildsguide.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tadjim339-links/runescape-dragonwilds-pixel-data.git"
+  }
+}
